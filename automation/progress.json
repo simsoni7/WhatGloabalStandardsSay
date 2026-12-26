@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-26T08:50:46.512482+00:00",
+  "workflow": "Deterministic source monitoring; not an AI or financial expert review",
+  "core_dataset_modified": false,
+  "approved_translations_added": 0,
+  "sources": [
+    {
+      "source": "malaysia_financial_metadata",
+      "upstream_commit": "247cf515f2065a38b72ae7bb1308a429868aa1ab",
+      "changed_files": [
+        "data-catalogue/bop_balance.json"
+      ],
+      "issues": [],
+      "status": "candidate_pending_review",
+      "commercial_license_baseline": "MIT",
+      "obligations": "Retain Government of Malaysia copyright and MIT license; review metadata context before adoption.",
+      "semantic_approval": false,
+      "adoption_allowed": false
+    },
+    {
+      "source": "apache_ofbiz",
+      "upstream_commit": "a11e1dda2e9d179c5bdafd19b66db771824ffc3a",
+      "changed_files": [],
+      "issues": [
+        "HTTPError: HTTP Error 404: Not Found",
+        "Incomplete source snapshot"
+      ],
+      "status": "blocked_pending_review",
+      "commercial_license_baseline": "Apache-2.0",
+      "obligations": "Retain LICENSE and NOTICE; state modifications.",
+      "semantic_approval": false,
+      "adoption_allowed": false
+    },
+    {
+      "source": "gnucash",
+      "upstream_commit": "14043b80008a61e11ab630cadcbba28b157776b9",
+      "changed_files": [
+        "po/vi.po",
+        "po/ru.po"
+      ],
+      "issues": [],
+      "status": "candidate_pending_review",
+      "commercial_license_baseline": "GPL-2.0-or-GPL-3.0",
+      "obligations": "Separate copyleft source pack; preserve PO copyrights and corresponding source.",
+      "semantic_approval": false,
+      "adoption_allowed": false
+    },
+    {
+      "source": "mifos",
+      "upstream_commit": "45ec7b82e9b14424a53ce9e8a847811f37f431bd",
+      "changed_files": [],
+      "issues": [],
+      "status": "unchanged",
+      "commercial_license_baseline": "MPL-2.0",
+      "obligations": "Preserve file-level copyleft, notices and corresponding source.",
+      "semantic_approval": false,
+      "adoption_allowed": false
+    }
+  ]
+}
